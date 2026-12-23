@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="332" viewBox="0 0 1080 332" role="img" aria-labelledby="title desc">
+ <title id="title">Night Fury landing pad perception</title>
+ <desc id="desc">A ZED camera supplies an image for YOLOv5s detection and stereo depth. Together they give the position of the landing pad relative to the camera. Illustrative geometry only.</desc>
+ <defs>
+ <marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path fill="#63e0c7" d="M0 0 8 4 0 8Z"/></marker>
+ <g id="pad" fill="none" stroke="currentColor"><circle r="28" stroke-width="3"/><path d="M-10 -15V15 M10 -15V15 M-10 0H10" stroke-width="6"/></g>
+ <g id="lens" stroke="#a3d5f8"><circle r="17" fill="#102c47" stroke-width="2"/><circle r="10" fill="#1c5072"/><circle r="5" fill="#0d192c"/><circle cx="3" cy="-4" r="2" fill="#d9f7fc"/></g>
+ </defs>
+ <rect width="1080" height="332" rx="15" fill="#0d192c"/>
+ <g font-family="DejaVu Sans, sans-serif" font-size="17" fill="#f3f7fc">
+ <text x="36" y="40" font-size="21" font-weight="bold">Landing pad perception</text>
+ <text x="1044" y="39" text-anchor="end" fill="#abc0d5" font-size="14" letter-spacing="1.6">NIGHT FURY  /  SYSTEM CONCEPT</text>
+ <path d="M36 60H1044" stroke="#344963"/>
+ <g stroke="#63e0c7" fill="none" stroke-width="2" marker-end="url(#tip)">
+  <path d="M239 175H299V125H380"/><path d="M239 175H299V241H380"/>
+  <path d="M647 125H711V175H776"/><path d="M647 241H711V175H776"/>
+ </g>
+ <rect x="48" y="149" width="184" height="52" rx="20" fill="#223e57" stroke="#7d9bb6" stroke-width="2"/>
+ <use xlink:href="#lens" x="77" y="175"/><use xlink:href="#lens" x="203" y="175"/>
+ <text x="140" y="180" text-anchor="middle" font-size="14" font-weight="bold">ZED</text>
+ <text x="140" y="239" text-anchor="middle">Stereo camera</text>
+ <g fill="#152a43" stroke="#405974"><rect x="390" y="83" width="248" height="86" rx="10"/><rect x="390" y="198" width="248" height="86" rx="10"/></g>
+ <use xlink:href="#pad" x="436" y="126" color="#e4eef9"/><rect x="402" y="92" width="68" height="68" fill="none" stroke="#63e0c7" stroke-width="2.5"/>
+ <text x="488" y="120" font-weight="bold">YOLOv5s</text><text x="488" y="144" font-size="15" fill="#b9cce0">Pad in image</text>
+ <g transform="translate(436 240) skewX(-20) scale(1 .63)" stroke-width="2" fill="#285876" stroke="#83c1e7"><path d="M-33 -36H33V36H-33Z"/><path d="M-33 -12H33 M-33 12H33 M-11 -36V36 M11 -36V36"/><circle r="19" fill="#53b5bd"/></g>
+ <text x="488" y="235" font-weight="bold">Stereo depth</text><text x="488" y="259" font-size="15" fill="#b9cce0">Scene geometry</text>
+ <g stroke="#85a8cb" stroke-width="1.7" fill="none"><path d="M817 162V90 M817 162L893 201 M817 162L1008 119"/><path d="M817 162L930 142" stroke-dasharray="5 5" stroke="#63e0c7"/></g>
+ <g transform="translate(930 142) scale(1.8 .82)"><use xlink:href="#pad" color="#63e0c7"/></g>
+ <circle cx="930" cy="142" r="4" fill="#fff"/>
+ <text x="915" y="239" text-anchor="middle" font-weight="bold">3D pad position</text><text x="915" y="263" text-anchor="middle" font-size="15" fill="#b9cce0">Relative to the camera</text>
+ </g>
+</svg>
